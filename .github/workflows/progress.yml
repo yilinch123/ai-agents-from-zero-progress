@@ -43,5 +43,14 @@ jobs:
             exit 0
           fi
           git commit -m "chore: 自动记录学习日期与进度 [skip ci]"
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              echo "推送成功"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "第 $i 次推送遇到并发，重试"
+            sleep 3
+          done
+          echo "推送失败，请手动运行一次工作流"
+          exit 1
