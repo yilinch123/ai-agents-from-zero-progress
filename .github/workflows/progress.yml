@@ -13,26 +13,26 @@ permissions:
   contents: write
   issues: write
 
+# 脚本每次都会全量重读 Issue，因此取消中间运行不会丢数据：
+# 连续点多个方框时只保留最后一次运行，一次把所有章节补齐。
 concurrency:
   group: learning-progress
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 3
     steps:
       - name: 检出仓库
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
-      - name: 准备 Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+          fetch-depth: 1
+      # 脚本只用标准库，直接用 runner 自带的 python3，省掉 setup-python 的下载/缓存
       - name: 同步打卡状态与日期
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python .github/scripts/update_progress.py
+        run: python3 .github/scripts/update_progress.py
       - name: 提交变更
         run: |
           git config user.name "github-actions[bot]"
@@ -44,13 +44,13 @@ jobs:
           fi
           git commit -m "chore: 自动记录学习日期与进度 [skip ci]"
           for i in 1 2 3; do
-            if git pull --rebase origin main && git push; then
+            if git push origin HEAD:main; then
               echo "推送成功"
               exit 0
             fi
-            git rebase --abort 2>/dev/null || true
+            git pull --rebase origin main || git rebase --abort 2>/dev/null || true
             echo "第 $i 次推送遇到并发，重试"
-            sleep 3
+            sleep 2
           done
           echo "推送失败，请手动运行一次工作流"
           exit 1
