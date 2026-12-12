@@ -13,18 +13,18 @@
 <!-- PROGRESS:START -->
 ### 学习总览
 
-**已完成 4 / 35 章（11%）**
+**已完成 3 / 35 章（9%）**
 
-`██░░░░░░░░░░░░░░░░░░` 11%
+`██░░░░░░░░░░░░░░░░░░` 9%
 
 | 阶段 | 完成 | 进度 |
 | --- | --- | --- |
 | 01 大模型基础能力构建 | 3 / 4 | `████████░░` |
-| 02 企业低代码平台开发与项目实战 | 1 / 6 | `██░░░░░░░░` |
+| 02 企业低代码平台开发与项目实战 | 0 / 6 | `░░░░░░░░░░` |
 | 03 大模型核心开发框架 | 0 / 19 | `░░░░░░░░░░` |
 | 04 大模型微调实践 | 0 / 6 | `░░░░░░░░░░` |
 
-累计打卡 1 天 · 最近打卡：2026-12-12 22:49:45（4 章） · [查看完整打卡记录](LEARNING-LOG.md)
+累计打卡 1 天 · 最近打卡：2026-12-12 22:33:27（3 章） · [查看完整打卡记录](LEARNING-LOG.md)
 <!-- PROGRESS:END -->
 
 ## 01 大模型基础能力构建
@@ -39,7 +39,7 @@
 - [ ] [第 3 章 基于 Coze & Dify 的智能体开发](<https://didilili.github.io/ai-agents-from-zero/#/3-基于Coze&Dify平台的智能体开发>)
 - [ ] [第 4 章 Python 调用 Dify 平台工作流](<https://didilili.github.io/ai-agents-from-zero/#/4-Python调用Dify平台工作流>)
 - [ ] [第 5 章 Python 调用 Coze 平台工作流](<https://didilili.github.io/ai-agents-from-zero/#/5-Python调用Coze平台工作流>)
-- [x] [第 6 章 Coze 与 Dify 的 Windows 平台部署](<https://didilili.github.io/ai-agents-from-zero/#/6-Coze与Dify的Windows平台部署>) · ✅ 2026-12-12 22:49:45
+- [ ] [第 6 章 Coze 与 Dify 的 Windows 平台部署](<https://didilili.github.io/ai-agents-from-zero/#/6-Coze与Dify的Windows平台部署>)
 - [ ] [第 7 章 企业级大模型部署](<https://didilili.github.io/ai-agents-from-zero/#/7-企业级大模型部署>)
 - [ ] [第 8 章 Docker 快速入门与 Dify 部署排障](<https://didilili.github.io/ai-agents-from-zero/#/8-Docker快速入门与Dify部署排障>)
 
