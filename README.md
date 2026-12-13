@@ -13,18 +13,18 @@
 <!-- PROGRESS:START -->
 ### 学习总览
 
-**已完成 6 / 35 章（17%）**
+**已完成 7 / 35 章（20%）**
 
-`███░░░░░░░░░░░░░░░░░` 17%
+`████░░░░░░░░░░░░░░░░` 20%
 
 | 阶段 | 完成 | 进度 |
 | --- | --- | --- |
 | 01 大模型基础能力构建 | 4 / 4 | `██████████` |
 | 02 企业低代码平台开发与项目实战 | 0 / 6 | `░░░░░░░░░░` |
-| 03 大模型核心开发框架 | 2 / 19 | `█░░░░░░░░░` |
+| 03 大模型核心开发框架 | 3 / 19 | `██░░░░░░░░` |
 | 04 大模型微调实践 | 0 / 6 | `░░░░░░░░░░` |
 
-累计打卡 2 天 · 最近打卡：2026-12-13 15:55:31（3 章） · [查看完整打卡记录](LEARNING-LOG.md)
+累计打卡 2 天 · 最近打卡：2026-12-13 18:57:14（4 章） · [查看完整打卡记录](LEARNING-LOG.md)
 <!-- PROGRESS:END -->
 
 ## 01 大模型基础能力构建
@@ -47,7 +47,7 @@
 
 - [x] [第 9 章 LangChain 概述与架构](<https://didilili.github.io/ai-agents-from-zero/#/9-LangChain概述与架构>) · ✅ 2026-12-13 12:28:47
 - [x] [第 10 章 LangChain 快速上手与 HelloWorld](<https://didilili.github.io/ai-agents-from-zero/#/10-LangChain快速上手与HelloWorld>) · ✅ 2026-12-13 15:55:31
-- [ ] [第 11 章 Model I/O 与模型接入](<https://didilili.github.io/ai-agents-from-zero/#/11-Model-I-O与模型接入>)
+- [x] [第 11 章 Model I/O 与模型接入](<https://didilili.github.io/ai-agents-from-zero/#/11-Model-I-O与模型接入>) · ✅ 2026-12-13 18:57:14
 - [ ] [第 12 章 Ollama 本地部署与调用](<https://didilili.github.io/ai-agents-from-zero/#/12-Ollama本地部署与调用>)
 - [ ] [第 13 章 提示词与消息模板](<https://didilili.github.io/ai-agents-from-zero/#/13-提示词与消息模板>)
 - [ ] [第 14 章 输出解析器](<https://didilili.github.io/ai-agents-from-zero/#/14-输出解析器>)
