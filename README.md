@@ -13,18 +13,18 @@
 <!-- PROGRESS:START -->
 ### 学习总览
 
-**已完成 11 / 35 章（31%）**
+**已完成 12 / 35 章（34%）**
 
-`██████░░░░░░░░░░░░░░` 31%
+`███████░░░░░░░░░░░░░` 34%
 
 | 阶段 | 完成 | 进度 |
 | --- | --- | --- |
 | 01 大模型基础能力构建 | 4 / 4 | `██████████` |
 | 02 企业低代码平台开发与项目实战 | 0 / 6 | `░░░░░░░░░░` |
-| 03 大模型核心开发框架 | 7 / 19 | `████░░░░░░` |
+| 03 大模型核心开发框架 | 8 / 19 | `████░░░░░░` |
 | 04 大模型微调实践 | 0 / 6 | `░░░░░░░░░░` |
 
-累计打卡 3 天 · 最近打卡：2026-12-14 17:39:57（3 章） · [查看完整打卡记录](LEARNING-LOG.md)
+累计打卡 3 天 · 最近打卡：2026-12-14 22:25:47（4 章） · [查看完整打卡记录](LEARNING-LOG.md)
 <!-- PROGRESS:END -->
 
 ## 01 大模型基础能力构建
@@ -52,7 +52,7 @@
 - [x] [第 13 章 提示词与消息模板](<https://didilili.github.io/ai-agents-from-zero/#/13-提示词与消息模板>) · ✅ 2026-12-14 11:21:01
 - [x] [第 14 章 输出解析器](<https://didilili.github.io/ai-agents-from-zero/#/14-输出解析器>) · ✅ 2026-12-14 16:27:44
 - [x] [第 15 章 LCEL 与链式调用](<https://didilili.github.io/ai-agents-from-zero/#/15-LCEL与链式调用>) · ✅ 2026-12-14 17:39:57
-- [ ] [第 16 章 记忆与对话历史（含 Redis 基础）](<https://didilili.github.io/ai-agents-from-zero/#/16-记忆与对话历史（含Redis基础）>)
+- [x] [第 16 章 记忆与对话历史（含 Redis 基础）](<https://didilili.github.io/ai-agents-from-zero/#/16-记忆与对话历史（含Redis基础）>) · ✅ 2026-12-14 22:25:47
 - [ ] [第 17 章 Tools 工具调用](<https://didilili.github.io/ai-agents-from-zero/#/17-Tools工具调用>)
 - [ ] [第 18 章 向量数据库与 Embedding 实战](<https://didilili.github.io/ai-agents-from-zero/#/18-向量数据库与Embedding实战>)
 - [ ] [第 19 章 RAG 检索增强生成](<https://didilili.github.io/ai-agents-from-zero/#/19-RAG检索增强生成>)
