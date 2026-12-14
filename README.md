@@ -13,18 +13,18 @@
 <!-- PROGRESS:START -->
 ### 学习总览
 
-**已完成 9 / 35 章（26%）**
+**已完成 10 / 35 章（29%）**
 
-`█████░░░░░░░░░░░░░░░` 26%
+`██████░░░░░░░░░░░░░░` 29%
 
 | 阶段 | 完成 | 进度 |
 | --- | --- | --- |
 | 01 大模型基础能力构建 | 4 / 4 | `██████████` |
 | 02 企业低代码平台开发与项目实战 | 0 / 6 | `░░░░░░░░░░` |
-| 03 大模型核心开发框架 | 5 / 19 | `███░░░░░░░` |
+| 03 大模型核心开发框架 | 6 / 19 | `███░░░░░░░` |
 | 04 大模型微调实践 | 0 / 6 | `░░░░░░░░░░` |
 
-累计打卡 3 天 · 最近打卡：2026-12-14 11:21:01（1 章） · [查看完整打卡记录](LEARNING-LOG.md)
+累计打卡 3 天 · 最近打卡：2026-12-14 16:27:44（2 章） · [查看完整打卡记录](LEARNING-LOG.md)
 <!-- PROGRESS:END -->
 
 ## 01 大模型基础能力构建
@@ -50,7 +50,7 @@
 - [x] [第 11 章 Model I/O 与模型接入](<https://didilili.github.io/ai-agents-from-zero/#/11-Model-I-O与模型接入>) · ✅ 2026-12-13 18:57:14
 - [x] [第 12 章 Ollama 本地部署与调用](<https://didilili.github.io/ai-agents-from-zero/#/12-Ollama本地部署与调用>) · ✅ 2026-12-13 19:40:02
 - [x] [第 13 章 提示词与消息模板](<https://didilili.github.io/ai-agents-from-zero/#/13-提示词与消息模板>) · ✅ 2026-12-14 11:21:01
-- [ ] [第 14 章 输出解析器](<https://didilili.github.io/ai-agents-from-zero/#/14-输出解析器>)
+- [x] [第 14 章 输出解析器](<https://didilili.github.io/ai-agents-from-zero/#/14-输出解析器>) · ✅ 2026-12-14 16:27:44
 - [ ] [第 15 章 LCEL 与链式调用](<https://didilili.github.io/ai-agents-from-zero/#/15-LCEL与链式调用>)
 - [ ] [第 16 章 记忆与对话历史（含 Redis 基础）](<https://didilili.github.io/ai-agents-from-zero/#/16-记忆与对话历史（含Redis基础）>)
 - [ ] [第 17 章 Tools 工具调用](<https://didilili.github.io/ai-agents-from-zero/#/17-Tools工具调用>)
