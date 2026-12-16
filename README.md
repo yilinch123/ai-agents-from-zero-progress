@@ -13,18 +13,18 @@
 <!-- PROGRESS:START -->
 ### 学习总览
 
-**已完成 14 / 35 章（40%）**
+**已完成 15 / 35 章（43%）**
 
-`████████░░░░░░░░░░░░` 40%
+`█████████░░░░░░░░░░░` 43%
 
 | 阶段 | 完成 | 进度 |
 | --- | --- | --- |
 | 01 大模型基础能力构建 | 4 / 4 | `██████████` |
 | 02 企业低代码平台开发与项目实战 | 0 / 6 | `░░░░░░░░░░` |
-| 03 大模型核心开发框架 | 10 / 19 | `█████░░░░░` |
+| 03 大模型核心开发框架 | 11 / 19 | `██████░░░░` |
 | 04 大模型微调实践 | 0 / 6 | `░░░░░░░░░░` |
 
-累计打卡 5 天 · 最近打卡：2026-12-16 15:00:31（1 章） · [查看完整打卡记录](LEARNING-LOG.md)
+累计打卡 5 天 · 最近打卡：2026-12-16 16:45:58（2 章） · [查看完整打卡记录](LEARNING-LOG.md)
 <!-- PROGRESS:END -->
 
 ## 01 大模型基础能力构建
@@ -55,7 +55,7 @@
 - [x] [第 16 章 记忆与对话历史（含 Redis 基础）](<https://didilili.github.io/ai-agents-from-zero/#/16-记忆与对话历史（含Redis基础）>) · ✅ 2026-12-14 22:25:47
 - [x] [第 17 章 Tools 工具调用](<https://didilili.github.io/ai-agents-from-zero/#/17-Tools工具调用>) · ✅ 2026-12-15 10:17:48
 - [x] [第 18 章 向量数据库与 Embedding 实战](<https://didilili.github.io/ai-agents-from-zero/#/18-向量数据库与Embedding实战>) · ✅ 2026-12-16 15:00:31
-- [ ] [第 19 章 RAG 检索增强生成](<https://didilili.github.io/ai-agents-from-zero/#/19-RAG检索增强生成>)
+- [x] [第 19 章 RAG 检索增强生成](<https://didilili.github.io/ai-agents-from-zero/#/19-RAG检索增强生成>) · ✅ 2026-12-16 16:45:58
 - [ ] [第 20 章 MCP 模型上下文协议](<https://didilili.github.io/ai-agents-from-zero/#/20-MCP模型上下文协议>)
 - [ ] [第 21 章 Agent 智能体](<https://didilili.github.io/ai-agents-from-zero/#/21-Agent智能体>)
 - [ ] [第 22 章 LangGraph 概述与快速入门](<https://didilili.github.io/ai-agents-from-zero/#/22-LangGraph概述与快速入门>)
