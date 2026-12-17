@@ -13,18 +13,18 @@
 <!-- PROGRESS:START -->
 ### 学习总览
 
-**已完成 17 / 35 章（49%）**
+**已完成 18 / 35 章（51%）**
 
-`██████████░░░░░░░░░░` 49%
+`██████████░░░░░░░░░░` 51%
 
 | 阶段 | 完成 | 进度 |
 | --- | --- | --- |
 | 01 大模型基础能力构建 | 4 / 4 | `██████████` |
 | 02 企业低代码平台开发与项目实战 | 0 / 6 | `░░░░░░░░░░` |
-| 03 大模型核心开发框架 | 13 / 19 | `███████░░░` |
+| 03 大模型核心开发框架 | 14 / 19 | `███████░░░` |
 | 04 大模型微调实践 | 0 / 6 | `░░░░░░░░░░` |
 
-累计打卡 6 天 · 最近打卡：2026-12-17 16:24:49（2 章） · [查看完整打卡记录](LEARNING-LOG.md)
+累计打卡 6 天 · 最近打卡：2026-12-17 21:54:00（3 章） · [查看完整打卡记录](LEARNING-LOG.md)
 <!-- PROGRESS:END -->
 
 ## 01 大模型基础能力构建
@@ -58,7 +58,7 @@
 - [x] [第 19 章 RAG 检索增强生成](<https://didilili.github.io/ai-agents-from-zero/#/19-RAG检索增强生成>) · ✅ 2026-12-16 16:45:58
 - [x] [第 20 章 MCP 模型上下文协议](<https://didilili.github.io/ai-agents-from-zero/#/20-MCP模型上下文协议>) · ✅ 2026-12-17 15:17:29
 - [x] [第 21 章 Agent 智能体](<https://didilili.github.io/ai-agents-from-zero/#/21-Agent智能体>) · ✅ 2026-12-17 16:24:49
-- [ ] [第 22 章 LangGraph 概述与快速入门](<https://didilili.github.io/ai-agents-from-zero/#/22-LangGraph概述与快速入门>)
+- [x] [第 22 章 LangGraph 概述与快速入门](<https://didilili.github.io/ai-agents-from-zero/#/22-LangGraph概述与快速入门>) · ✅ 2026-12-17 21:54:00
 - [ ] [第 23 章 LangGraph API：图与状态](<https://didilili.github.io/ai-agents-from-zero/#/23-LangGraphAPI：图与状态>)
 - [ ] [第 24 章 LangGraph API：节点、边与进阶](<https://didilili.github.io/ai-agents-from-zero/#/24-LangGraphAPI：节点、边与进阶>)
 - [ ] [第 25 章 LangGraph 高级特性](<https://didilili.github.io/ai-agents-from-zero/#/25-LangGraph高级特性>)
